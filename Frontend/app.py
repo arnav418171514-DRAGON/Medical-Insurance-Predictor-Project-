@@ -79,7 +79,7 @@ if st.button("✨Predict"):
     try:
         response = requests.post(API_URL, json=payload, timeout=20)
         response.raise_for_status()
-        prediction_usd = float(response.json()["predicted_charges"])
+        prediction_usd = float(response.json()["predicted_charges"])# This the key that converts the JSON output to dict and selected only the value of that key in dictionary
     except requests.RequestException as e:
         st.error("Unable To Reach Prediction Service")
         st.caption(str(e))
