@@ -1,0 +1,22 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.Backend
+    container_name: insurance_backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.docker
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.Frontend
+    container_name: insurance_frontend
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend
+    env_file:
+      - .env.docker

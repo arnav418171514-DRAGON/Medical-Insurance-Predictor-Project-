@@ -1,0 +1,16 @@
+.venv/
+.git/
+.gitignore
+.vscode/
+**/__pycache__/
+**/*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+logs/
+notebook/
+README.md
+.env
+.env.*
+
+dataset/
