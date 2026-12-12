@@ -1,0 +1,90 @@
+2026-12-13 01:50:37,449 | INFO | Dataset with shape (1338, 7) was loaded !!
+2026-12-13 01:50:37,452 | INFO | Dataset has been split into training and testing sets with test size 0.25, Train Shape (1003, 6), Test Shape (335, 6)
+2026-12-13 01:50:37,672 | INFO | Model Evaluation:
+RMSE (Train): 3636.6164149235274
+RMSE (Test): 4486.400951515099
+2026-12-13 01:50:37,673 | INFO | Model Evaluation:
+MAE (Train): 1985.3026222079786
+MAE (Test): 2472.99668613889
+2026-12-13 01:50:37,674 | INFO | Model Evaluation:
+R2 Score (Train): 0.908850072005543
+R2 Score (Test): 0.8666071875580995
+2026-12-13 02:36:42,413 | INFO | Model has been loaded successfully
+2026-12-13 02:39:24,574 | INFO | Input data converted to DataFrame with shape (1, 6)
+2026-12-13 02:39:24,652 | INFO | Prediction made successfully: 9390.172358814085
+2026-12-13 02:39:28,369 | INFO | Input data converted to DataFrame with shape (1, 6)
+2026-12-13 02:39:28,401 | INFO | Prediction made successfully: 9390.172358814087
+2026-12-13 02:41:27,569 | INFO | Input data converted to DataFrame with shape (1, 6)
+2026-12-13 02:41:27,603 | INFO | Prediction made successfully: 2441.7590851982236
+2026-12-13 02:42:38,963 | INFO | Model has been loaded successfully
+2026-12-13 02:42:41,356 | INFO | Model has been loaded successfully
+2026-12-13 02:42:43,595 | INFO | Model has been loaded successfully
+2026-12-13 02:42:45,987 | INFO | Model has been loaded successfully
+2026-12-13 02:42:52,173 | INFO | Model has been loaded successfully
+2026-12-13 02:42:55,195 | INFO | Model has been loaded successfully
+2026-12-13 02:42:57,631 | INFO | Model has been loaded successfully
+2026-12-13 02:43:00,759 | INFO | Model has been loaded successfully
+2026-12-13 02:43:03,787 | INFO | Model has been loaded successfully
+2026-12-13 02:43:06,707 | INFO | Model has been loaded successfully
+2026-12-13 02:43:14,119 | INFO | Model has been loaded successfully
+2026-12-13 02:43:19,287 | INFO | Model has been loaded successfully
+2026-12-13 02:43:22,268 | INFO | Model has been loaded successfully
+2026-12-13 02:43:27,455 | INFO | Model has been loaded successfully
+2026-12-13 02:43:32,594 | INFO | Model has been loaded successfully
+2026-12-13 02:43:34,902 | INFO | Model has been loaded successfully
+2026-12-13 02:43:37,257 | INFO | Model has been loaded successfully
+2026-12-13 02:43:42,390 | INFO | Model has been loaded successfully
+2026-12-13 02:43:45,602 | INFO | Model has been loaded successfully
+2026-12-13 02:44:14,752 | INFO | Model has been loaded successfully
+2026-12-13 02:44:19,065 | INFO | Model has been loaded successfully
+2026-12-13 02:44:22,166 | INFO | Model has been loaded successfully
+2026-12-13 02:44:25,062 | INFO | Model has been loaded successfully
+2026-12-13 02:44:36,624 | INFO | Model has been loaded successfully
+2026-12-13 02:44:46,070 | INFO | Model has been loaded successfully
+2026-12-13 02:44:50,171 | INFO | Model has been loaded successfully
+2026-12-13 02:47:22,892 | INFO | Model has been loaded successfully
+2026-12-13 02:47:26,152 | INFO | Model has been loaded successfully
+2026-12-13 02:47:29,109 | INFO | Model has been loaded successfully
+2026-12-13 02:47:31,459 | INFO | Model has been loaded successfully
+2026-12-13 02:47:33,695 | INFO | Model has been loaded successfully
+2026-12-13 02:47:35,907 | INFO | Model has been loaded successfully
+2026-12-13 02:47:39,862 | INFO | Model has been loaded successfully
+2026-12-13 02:47:42,885 | INFO | Model has been loaded successfully
+2026-12-13 02:47:46,837 | INFO | Model has been loaded successfully
+2026-12-13 02:47:49,111 | INFO | Model has been loaded successfully
+2026-12-13 02:47:51,378 | INFO | Model has been loaded successfully
+2026-12-13 02:47:54,462 | INFO | Model has been loaded successfully
+2026-12-13 02:47:59,438 | INFO | Model has been loaded successfully
+2026-12-13 02:48:06,795 | INFO | Model has been loaded successfully
+2026-12-13 02:48:09,804 | INFO | Model has been loaded successfully
+2026-12-13 02:48:12,005 | INFO | Model has been loaded successfully
+2026-12-13 02:48:14,271 | INFO | Model has been loaded successfully
+2026-12-13 02:48:21,853 | INFO | Model has been loaded successfully
+2026-12-13 02:48:24,418 | INFO | Model has been loaded successfully
+2026-12-13 02:48:31,019 | INFO | Model has been loaded successfully
+2026-12-13 02:48:46,940 | INFO | Model has been loaded successfully
+2026-12-13 02:49:04,369 | INFO | Model has been loaded successfully
+2026-12-13 02:49:10,535 | INFO | Model has been loaded successfully
+2026-12-13 02:49:12,806 | INFO | Model has been loaded successfully
+2026-12-13 02:49:15,162 | INFO | Model has been loaded successfully
+2026-12-13 02:49:18,779 | INFO | Model has been loaded successfully
+2026-12-13 02:49:24,133 | INFO | Model has been loaded successfully
+2026-12-13 02:49:34,862 | INFO | Model has been loaded successfully
+2026-12-13 02:49:38,868 | INFO | Model has been loaded successfully
+2026-12-13 02:49:41,844 | INFO | Model has been loaded successfully
+2026-12-13 02:49:44,150 | INFO | Model has been loaded successfully
+2026-12-13 02:49:46,541 | INFO | Model has been loaded successfully
+2026-12-13 02:49:48,882 | INFO | Model has been loaded successfully
+2026-12-13 02:49:51,909 | INFO | Model has been loaded successfully
+2026-12-13 02:49:56,041 | INFO | Model has been loaded successfully
+2026-12-13 02:49:58,461 | INFO | Model has been loaded successfully
+2026-12-13 02:50:04,668 | INFO | Model has been loaded successfully
+2026-12-13 02:50:08,795 | INFO | Model has been loaded successfully
+2026-12-13 02:50:11,170 | INFO | Model has been loaded successfully
+2026-12-13 02:50:13,530 | INFO | Model has been loaded successfully
+2026-12-13 02:50:17,714 | INFO | Model has been loaded successfully
+2026-12-13 02:50:20,182 | INFO | Model has been loaded successfully
+2026-12-13 02:50:54,194 | INFO | Model has been loaded successfully
+2026-12-13 03:31:38,298 | INFO | Model has been loaded successfully
+2026-12-13 03:31:54,350 | INFO | Input data converted to DataFrame with shape (1, 6)
+2026-12-13 03:31:54,406 | INFO | Prediction made successfully: 19010.063897953914
